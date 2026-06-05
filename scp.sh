@@ -9,4 +9,4 @@ if [ $? -eq 0 ]; then
 echo "✅ Backup completed successfully"
 else
 echo "❌ Backup failed"
-fi
+echo " practice "
